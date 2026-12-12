@@ -18,7 +18,7 @@ npx skills add Pr1p/pr1p-skills --skill orca-private-wss
 
 | Skill | One-liner | Best For |
 | :--- | :--- | :--- |
-| [`orca-private-wss`](./skills/orca-private-wss/SKILL.md) | Deploy a self-hosted fixed-IP **Nginx WSS reverse proxy + outbound reverse tunnel** for Orca Mobile pairing — zero phone VPN slot conflict (no Tailscale needed) and low-latency cellular access. | 手机蜂窝网随时远程连家里/公司电脑跑 Orca + GPT-6.3 / Neon，不占手机 VPN 槽位 |
+| [`orca-private-wss`](./skills/orca-private-wss/SKILL.md) | Deploy a self-hosted fixed-IP **Nginx WSS reverse proxy + outbound reverse tunnel** for Orca Mobile pairing — zero phone VPN slot conflict (no Tailscale needed) and low-latency cellular access. | 手机蜂窝网随时远程连家里/公司电脑跑 Orca + GPT-6.3 多 Agent，不占手机 VPN 槽位 |
 
 > More battle-tested skills coming soon: Orca Relay architecture teardown notes, multi-agent workflow templates, and editorial diagram generators. Follow **[@Pr1p_1998](https://x.com/Pr1p_1998)** on X for updates.
 
