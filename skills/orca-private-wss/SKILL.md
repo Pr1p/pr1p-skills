@@ -1,6 +1,6 @@
 ---
 name: orca-private-wss
-description: "Set up a self-hosted fixed-IP Nginx WSS reverse proxy and outbound reverse tunnel for Orca Mobile remote pairing (no Tailscale VPN slot conflict, no public IP required on desktop, low-latency cellular access). Use when the user asks to configure a custom wss:// endpoint for Orca desktop/mobile, fix Tailscale VPN conflicts on mobile, deploy Nginx WebSocket proxying for Orca port 6768, or troubleshoot Orca custom WSS connections."
+description: "Set up a self-hosted fixed-IP Nginx WSS reverse proxy and outbound reverse tunnel for Orca Mobile remote pairing (no Tailscale VPN slot conflict, no public IP required on desktop, low-latency cellular access). Use when the user asks to configure a custom wss:// endpoint for Orca desktop/mobile, fix mobile VPN slot conflicts, deploy Nginx WebSocket proxying for Orca port 6768, or troubleshoot Orca custom WSS connections. Also trigger on Chinese requests such as Orca 自定义 wss、手机连家里电脑、不占手机 VPN 槽位、Orca 私有中继、Nginx WebSocket 反代 6768、frp/autossh 反向隧道配 Orca。"
 ---
 
 # Orca Private WSS Relay Setup (`orca-private-wss`)
