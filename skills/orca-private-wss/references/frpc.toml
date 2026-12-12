@@ -1,0 +1,18 @@
+# Desktop frpc.toml (outbound reverse tunnel -> VPS loopback)
+# Keep remotePort 16768 blocked on VPS public firewall; only Nginx on 127.0.0.1 should reach it.
+
+serverAddr = "203.0.113.10"
+serverPort = 7000
+
+auth.method = "token"
+auth.token = "REPLACE_WITH_STRONG_RANDOM_TOKEN"
+
+transport.heartbeatInterval = 30
+transport.heartbeatTimeout = 90
+
+[[proxies]]
+name = "orca-desktop-wss"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 6768
+remotePort = 16768
