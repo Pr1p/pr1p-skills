@@ -2,7 +2,7 @@
 
 **Production-tested AI Agent skills for developer workflows, remote engineering, and multi-agent setups — built by [@Pr1p_1998](https://x.com/Pr1p_1998).**
 
-面向一线工程师的实战级 AI Agent Skill 集合——拒绝空谈概念，只沉淀亲测跑通、装上就能干活的工程工作流（兼容 **Claude Code · Codex · Cursor · Orca · Antigravity**）。
+面向一线工程师的实战级 AI Agent Skill 集合——拒绝空谈概念，只沉淀亲测跑通、装上就能干活的工程工作流（标准 Agent Skill 格式，支持 **Claude Code · Codex · Antigravity** 等主流 Agent，在 **Orca** 中可直接使用）。
 
 ```bash
 # Install all skills / 一键安装全套
